@@ -1,0 +1,39 @@
+# Road Vehicle Images Dataset for YOLOv8
+# 注意：如果你的数据实际路径不同，请修改 path。
+# 推荐结构：
+# datasets/road_vehicle/
+# ├── images/train
+# ├── images/val
+# ├── labels/train
+# └── labels/val
+
+path: datasets/road_vehicle
+train: images/train
+val: images/val
+test: images/test
+
+# Road Vehicle Images Dataset 常见为 21 类。
+# 如果你下载后的原始 data.yaml 类别顺序不同，请以原始文件为准。
+nc: 21
+names:
+  0: car
+  1: three_wheelers_cng
+  2: rickshaw
+  3: bus
+  4: truck
+  5: pickup
+  6: minivan
+  7: suv
+  8: van
+  9: bicycle
+  10: auto_rickshaw
+  11: motorbike
+  12: human_hauler
+  13: wheelbarrow
+  14: ambulance
+  15: minibus
+  16: taxi
+  17: army_vehicle
+  18: scooter
+  19: policecar
+  20: garbagevan

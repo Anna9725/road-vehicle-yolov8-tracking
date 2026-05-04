@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Dataset
+datasets/
+
+# Training outputs
+runs/
+swanlog/
+swanlab/
+wandb/
+
+# Videos
+videos/
+*.mp4
+*.avi
+*.mov
+
+# Model weights
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# System files
+.DS_Store
+Thumbs.db
