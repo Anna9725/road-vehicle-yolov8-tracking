@@ -235,5 +235,6 @@ weights/yolov8s_road_vehicle_best.pt
 ## 11. GitHub Repository
 
 ```text
-待补充：你的 GitHub Repo 链接
+https://github.com/Anna9725/road-vehicle-yolov8-tracking
 ```
+
